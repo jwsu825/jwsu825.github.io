@@ -35,6 +35,9 @@ Strong candidates may have opportunities to continue into a PhD position at USTC
 
 News
 ======
+- Three papers (two first author) are accepted to AAAI 2027 Main Track
+- One paper (as first author) is accepted to TMLR
+- Will serve as an Area Chair for ICML 2027.
 - will serve as an Area Chair for ICLR 2027
 - One paper (as corresponding author) is accepted to TMLR
 - One paper (as first author) is accepted to TMLR
