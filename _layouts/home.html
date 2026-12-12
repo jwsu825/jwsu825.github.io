@@ -1,0 +1,91 @@
+---
+layout: default
+---
+{% assign author = site.author %}
+{% assign cv = site.data.navigation.main | where: 'title', 'CV' | first %}
+<main id="main" class="home">
+  <section class="profile" aria-labelledby="profile-name">
+    <div class="wrap profile-inner">
+      <div class="profile-info">
+        <h1 id="profile-name">{{ author.name_en }} <span lang="zh-Hans">{{ author.name_zh }}</span></h1>
+        <p class="position">{{ author.position }}</p>
+        <p class="institution">{{ author.employer }}</p>
+        <div class="contact-links">
+          <a class="contact-primary" href="mailto:{{ author.email }}">{% include icon.html name="mail" %}Email</a>
+          <a href="{{ author.googlescholar | escape }}">{% include icon.html name="scholar" %}Google Scholar</a>
+          {% if cv %}<a href="{{ cv.url | relative_url }}" type="application/pdf" aria-label="CV (PDF)">{% include icon.html name="paper" %}CV</a>{% endif %}
+        </div>
+      </div>
+      <img class="portrait" src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="Portrait of {{ author.name_en }}" width="300" height="300" fetchpriority="high">
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="home-columns home-section">
+      <section aria-labelledby="about">
+        <h2 id="about">About me</h2>
+        {{ content }}
+        <div class="opportunities">
+          {% include icon.html name="announce" %}
+          <div>
+            <h3>Prospective students</h3>
+            <p>{{ page.opportunities.intro }}</p>
+            <details>
+              <summary>How to apply {% include icon.html name="chevron" %}</summary>
+              <p>Please <a href="mailto:{{ author.email }}">email me</a> with a brief introduction, your background, and the research areas or projects you’d like to pursue.</p>
+              <p>{{ page.opportunities.topics }}</p>
+              <p>{{ page.opportunities.mentorship }}</p>
+              <a href="{{ '/guides/student-interface/' | relative_url }}">Read my guide to working together</a>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="news" aria-labelledby="news">
+        <h2 id="news">Latest news</h2>
+        {% assign preview_count = 5 %}
+        {% include news-list.html offset=0 limit=preview_count %}
+        {% if site.data.news.size > preview_count %}
+          <details>
+            <summary><span class="when-closed">View all news</span><span class="when-open">Show less</span> {% include icon.html name="chevron" %}</summary>
+            {% include news-list.html offset=preview_count limit=site.data.news.size %}
+          </details>
+        {% endif %}
+      </section>
+    </div>
+
+    <section class="research home-section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <p>{{ page.research.approach }}</p>
+      <ol class="projects">
+        {% for project in page.research.projects %}
+          <li>
+            <h3>{{ project.title }}</h3>
+            <p>{{ project.description }}</p>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+
+    <div class="home-columns home-section">
+      <section aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        {% for entry in page.education %}
+          <div class="degree">
+            <h3>{{ entry.degree }}</h3>
+            <p class="university">{{ entry.university }}</p>
+            {% if entry.detail %}<p>{{ entry.detail }}</p>{% endif %}
+            {% if entry.honors %}<p class="honors">{{ entry.honors }}</p>{% endif %}
+          </div>
+        {% endfor %}
+      </section>
+      <section class="service" aria-labelledby="service">
+        <h2 id="service">Professional service</h2>
+        <p>I serve as an area chair, reviewer, or editor for the following venues.</p>
+        <h3>Conferences</h3>
+        <p>{{ page.service.conferences }}</p>
+        <h3>Journals</h3>
+        <p>{{ page.service.journals }}</p>
+      </section>
+    </div>
+  </div>
+</main>

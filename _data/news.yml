@@ -1,0 +1,29 @@
+# Newest first. Use paper, service, or award for the icon.
+- type: paper
+  text: "Three papers accepted to the **AAAI 2027** Main Track, two as first author."
+- type: paper
+  text: "One first-author paper accepted to **TMLR**."
+- type: service
+  text: "I’ll serve as an Area Chair for **ICML 2027**."
+- type: service
+  text: "I’ll serve as an Area Chair for **ICLR 2027**."
+- type: paper
+  text: "One paper accepted to **TMLR** as corresponding author."
+- type: paper
+  text: "One first-author paper accepted to **TMLR**."
+- type: paper
+  text: "One paper accepted to **KDD 2026** as corresponding author."
+- type: award
+  text: "I received the **ICML 2026** Gold Reviewer Award."
+- type: service
+  text: "Area Chair for **NeurIPS 2026**."
+- type: paper
+  text: "One paper accepted to **EuroSys 2026** as corresponding author."
+- type: paper
+  text: "Two papers accepted to **ICLR 2026**, one as corresponding author."
+- type: paper
+  text: "One first-author paper accepted to **SIAM Journal on Mathematics of Data Science**."
+- type: paper
+  text: "One first-author paper accepted to **Transactions on Economics and Computation**."
+- type: service
+  text: "Area Chair for **ICLR 2026**."

@@ -2,6 +2,8 @@
 layout: archive
 title: "CV"
 permalink: /cv/
+redirect_to: /files/JunweiSu_Resume.pdf
+sitemap: false
 author_profile: true
 redirect_from:
   - /resume
@@ -41,12 +43,6 @@ Skills
   * Sub-skill 2.3
 * Skill 3
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
 Talks
 ======
   <ul>{% for post in site.talks reversed %}

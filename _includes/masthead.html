@@ -1,26 +1,24 @@
-{% include base_path %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-            {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-          <li id="theme-toggle" class="masthead__menu-item persist tail">
-            <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></a>
-          </li>
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="{{ '/' | relative_url }}">
+      <img src="{{ '/images/mark.svg' | relative_url }}" width="36" height="36" alt="">
+      {{ site.author.name_en }}
+    </a>
+    <button class="icon-button" id="menu-toggle" type="button" aria-controls="main-nav" aria-label="Navigation menu" aria-expanded="false">
+      {% include icon.html name="menu" %}{% include icon.html name="close" %}
+    </button>
+    <nav aria-label="Main" id="main-nav">
+      {% assign section = page.url | split: '/' %}
+      {% for link in site.data.navigation.main %}
+        {% assign link_section = link.url | split: '/' %}
+        <a href="{{ link.url | relative_url }}"{% if link.url contains '.pdf' %} aria-label="{{ link.title }} (PDF)"{% endif %}{% if page.url == link.url or section[1] and section[1] == link_section[1] %} aria-current="page"{% endif %}>
+          {{ link.title }}{% if link.url contains '.pdf' %}{% include icon.html name="external" %}{% endif %}
+        </a>
+      {% endfor %}
+    </nav>
+    <button class="icon-button" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+      {% include icon.html name="moon" %}{% include icon.html name="sun" %}
+    </button>
   </div>
-</div>
+</header>

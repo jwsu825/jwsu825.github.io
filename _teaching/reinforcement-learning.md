@@ -7,6 +7,8 @@ venue: "University of Science and Technology of China"
 date: 2026-08-31
 location: "Hefei, China"
 share: false
+excerpt: "How do agents learn to make decisions through interaction? This course connects the mathematical foundations of reinforcement learning with modern algorithms for control, robotics, recommendation, and games."
+materials: teaching-material
 ---
 
 ## Course Overview

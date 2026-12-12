@@ -1,0 +1,85 @@
+// Locally hosted variable fonts keep the page independent of font services.
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("../fonts/source-serif-4-latin.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #102241;
+  --accent: #235cc6;
+  --muted: #51617a;
+  --soft: #f3f7fe;
+  --tint: #eaf1ff;
+  --profile-bg: linear-gradient(109deg, #f8faff 5%, #eff5ff 58%, #e5efff);
+  --button-edge: #c6d2e6;
+  --global-bg-color: #fff;
+  --global-text-color: #34425a;
+  --global-text-color-light: var(--muted);
+  --global-link-color: var(--accent);
+  --global-link-color-visited: var(--accent);
+  --global-link-color-hover: #103d98;
+  --global-border-color: #dfe6f0;
+  --header-height: 78px;
+  --page-width: 1112px;
+  --gutter: clamp(22px, 6vw, 80px);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #edf3ff;
+  --accent: #94baff;
+  --muted: #b2bfd6;
+  --soft: #182740;
+  --tint: #223759;
+  --profile-bg: linear-gradient(109deg, #121f34, #172d51);
+  --button-edge: #425576;
+  --global-bg-color: #101b2c;
+  --global-text-color: #ced9ec;
+  --global-text-color-light: var(--muted);
+  --global-link-color: var(--accent);
+  --global-link-color-visited: var(--accent);
+  --global-link-color-hover: #c4d8ff;
+  --global-border-color: #2c3e59;
+}
+
+html {
+  scroll-padding-top: var(--header-height);
+}
+
+.wrap {
+  width: calc(100% - 2 * var(--gutter));
+  max-width: var(--page-width);
+  margin-inline: auto;
+}
+
+h1, h2, h3, h4, strong { color: var(--ink); }
+strong { font-weight: 635; }
+a { text-underline-offset: 3px; }
+a:hover { color: var(--global-link-color-hover); }
+a:focus-visible, button:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+svg.icon {
+  fill: none;
+  top: auto;
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  a, button, summary { transition: background-color .16s, border-color .16s, color .16s; }
+}

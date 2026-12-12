@@ -1,0 +1,8 @@
+<ul class="news-list">
+  {% for item in site.data.news offset:include.offset limit:include.limit %}
+    <li>
+      <span class="news-icon news-icon--{{ item.type }}">{% include icon.html name=item.type %}</span>
+      {{ item.text | markdownify }}
+    </li>
+  {% endfor %}
+</ul>

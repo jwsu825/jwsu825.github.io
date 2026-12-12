@@ -13,4 +13,6 @@ author_profile: true
 
 {% for post in site.talks reversed %}
   {% include archive-single-talk.html %}
+{% else %}
+  <p>There are no talks listed yet. You can find my lecture slides and course materials on the <a href="{{ '/teaching/' | relative_url }}">Teaching page</a>.</p>
 {% endfor %}

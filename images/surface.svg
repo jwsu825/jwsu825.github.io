@@ -1,0 +1,40 @@
+---
+layout: null
+sitemap: false
+---
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.29" stop-color="white" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="white" stop-opacity=".85"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="right"><rect width="1440" height="420" fill="url(#fade)"/></mask>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".95" fill="#679ce7" opacity=".23"/>
+    </pattern>
+  </defs>
+  <g mask="url(#right)">
+    <rect width="1440" height="420" fill="url(#dots)"/>
+    <!-- A family of curves sweeps across the graph behind the portrait. -->
+    <g fill="none" stroke="#6495ed" stroke-width=".95" opacity=".4">
+      {% for i in (0..32) %}
+        <path d="M300 {{ i | times: 4 | plus: 333 }}
+          C580 {{ i | times: 3 | plus: 510 }} 664 {{ i | times: 10 | plus: 58 }} 854 {{ i | times: 4 | plus: 204 }}
+          S1140 {{ i | plus: 344 }} 1250 {{ i | times: 4.6 | plus: 206 }}
+          S1450 {{ i | times: 9 | plus: -22 }} 1620 {{ i | times: 5 | plus: 90 }}"/>
+      {% endfor %}
+    </g>
+    <g fill="none" stroke="#739ee2" opacity=".43">
+      <path d="m490 342 186-125 16-83 81-43 90 46 116-71 137 91 113-77 72 25 95-44 74 55M676 217l97-126 39 166 51-120 65 66M692 134l171 3m-51 120 98 65-138 40-96-145 136 40m417-177 40 140 32-115 75 90 20-134m-127 159 107-25 94-79m-94 79 57 98-122 31-42-104-180 72m222 32 65-129m-330 82 183-197M773 91l16-110m440 99 51-96m116 77 56-76"/>
+    </g>
+    <g fill="#5184da" opacity=".8">
+      <circle cx="676" cy="217" r="4.5"/><circle cx="692" cy="134" r="2.8"/>
+      <circle cx="773" cy="91" r="5.5"/><circle cx="863" cy="137" r="3.5"/>
+      <circle cx="812" cy="257" r="5"/><circle cx="772" cy="362" r="3.5"/>
+      <circle cx="1229" cy="80" r="3"/><circle cx="1301" cy="105" r="5"/>
+      <circle cx="1396" cy="61" r="3"/><circle cx="1269" cy="220" r="4"/>
+      <circle cx="1376" cy="195" r="5"/><circle cx="1311" cy="324" r="3"/>
+    </g>
+  </g>
+</svg>

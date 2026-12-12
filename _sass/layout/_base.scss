@@ -13,10 +13,11 @@ body {
   background-color: var(--global-bg-color);
 
   margin: 0;
-  padding: $masthead-height 0 0;
-  padding-bottom: 9em;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   font-family: $global-font-family;
-  line-height: 1.5;
+  line-height: 1.7;
 
   &.overflow--hidden {
     /* when primary navigation is visible, the content in the background won't scroll */
@@ -339,11 +340,7 @@ nav {
     }
   }
 
-/* Global animation transition */
-b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a, tr, td, form button, input[type="submit"], .btn, .highlight, .archive__item-teaser {
-  -webkit-transition: $global-transition;
-  transition: $global-transition;
-}
+
 
 /* ==========================================================================
    PRINT STYLES
@@ -354,7 +351,7 @@ b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a,
    ========================================================================== */
 
    @media print {
-    .masthead,
+    .site-header,
     .toc,
     .page__share,
     .page__related,

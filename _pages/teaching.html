@@ -4,9 +4,13 @@ title: "Teaching"
 permalink: /teaching/
 author_profile: true
 ---
-
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% for course in site.teaching reversed %}
+  <article class="course">
+    <h2><a href="{{ course.url | relative_url }}">{{ course.title }}</a></h2>
+    <p class="course-meta">{{ course.venue }} &middot; {{ course.date | date: '%Y' }}</p>
+    {% if course.excerpt %}{{ course.excerpt | markdownify }}{% endif %}
+    {% if course.materials %}
+      <a class="materials-link" href="{{ course.url | relative_url }}#{{ course.materials }}">{% include icon.html name="paper" %}Lecture materials</a>
+    {% endif %}
+  </article>
 {% endfor %}
