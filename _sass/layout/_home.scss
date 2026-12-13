@@ -220,9 +220,20 @@
 }
 
 .research > p { max-width: 80ch; }
+.research > ul {
+  margin: 0 0 28px;
+  padding: 0 0 26px 1.25em;
+  border-bottom: 1px solid var(--global-border-color);
+  font-size: 16px;
+
+  li { padding-left: .3em; max-width: 98ch; }
+  li + li { margin-top: .8em; }
+  li::marker { color: var(--accent); }
+}
+
 .projects {
   list-style: none;
-  margin: 34px 0 0;
+  margin: 24px 0 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -235,6 +246,10 @@
     margin: 0;
     font-size: 16px;
     counter-increment: project;
+  }
+  li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: 98ch;
   }
   li::before {
     position: absolute;

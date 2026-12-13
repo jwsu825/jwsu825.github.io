@@ -6,23 +6,32 @@ redirect_from:
   - /about/
   - /about.html
 
-# The two paragraphs below the front matter are the short biography.
+# The short biography follows the front matter.
 opportunities:
   intro: I’m looking for research assistants and postgraduate students with strong backgrounds in mathematics and programming.
   topics: I welcome projects on efficient, trustworthy, and data-efficient machine learning, algorithm–system co-design, AI for science and operations research, and agents built on large language models.
   mentorship: Strong candidates may have the opportunity to pursue a PhD at USTC. I can also offer mentorship, recommendations, and introductions to support applications to other institutions.
 
 research:
-  approach: I start by identifying what gives a learning problem its structure. I use that structure to design algorithms and systems that scale, then study how well they support decisions in science, operations, and society.
+  approach: |
+    My research is guided by a three-part mission.
+
+    - **Understand the structure.** Identify and formalize useful structures in machine learning problems, and develop theoretical foundations that explain how and why learning algorithms work.
+    - **Design better algorithms and systems.** Leverage these structures to develop more efficient, scalable, and trustworthy machine learning algorithms and systems through algorithm–system co-design.
+    - **Solve meaningful problems.** Apply principled machine learning methods to important scientific, engineering, operational, and societal problems where better models can support better decisions.
+
+    My current research focuses on the following directions.
   projects:
+    - title: Reinforcement learning and large model post-training
+      description: I study the theoretical foundations and algorithmic design of reinforcement learning, with a particular interest in sample efficiency, exploration, reward modeling, and the post-training of large-scale models.
+    - title: Scalable and efficient machine learning systems
+      description: I investigate the interplay between learning algorithms and computing systems, seeking to develop principled approaches to algorithm–system co-design that improve the efficiency, scalability, and reliability of large-scale machine learning.
+    - title: Recursive self-improvement and agentic systems
+      description: I study the learning dynamics of AI agents and the mechanisms underlying recursive self-improvement (RSI). I am particularly interested in understanding when and how AI systems can improve their own capabilities, learning strategies, and problem-solving processes through experience and feedback.
     - title: Trustworthy and efficient graph learning
-      description: How can we make graph learning scalable and interpretable, even for large networks and real-time applications?
-    - title: Machine learning systems
-      description: I study how theoretical insights can guide the joint design of learning algorithms and the systems that run them.
+      description: I develop theoretical foundations and scalable algorithms for learning from graph-structured and temporal data, with an emphasis on efficiency, interpretability, robustness, and reliability in complex networked environments.
     - title: AI for science and operations research
-      description: I explore how machine learning can help solve problems in computational physics, biology, environmental science, and operations research.
-    - title: Agentic systems
-      description: I study how AI agents behave and how learning algorithms, particularly post-training methods for large language models, can improve their performance.
+      description: I explore how machine learning and reinforcement learning can advance scientific discovery, engineering design, and operational decision-making, particularly in problems involving complex dynamics, uncertainty, and resource constraints.
 
 education:
   - degree: PhD in Computer Science
@@ -39,6 +48,8 @@ service:
   conferences: ICML, NeurIPS, ICLR, AISTATS, KDD, AAAI
   journals: ToN, TKDE, TKDD, TNNLS
 ---
-I’m a tenure-track Associate Professor at the University of Science and Technology of China (USTC). My research spans **machine learning theory, algorithms, and systems**. I focus on graph learning, temporal modeling, and distributed learning.
+I’m a tenure-track Associate Professor at the University of Science and Technology of China (USTC). My research spans **machine learning theory, algorithms, and systems**, with a current focus on the post-training of large-scale models, recursive self-improvement (RSI), and scalable and efficient machine learning systems.
 
-I’m particularly interested in how designing algorithms and systems together can make AI more efficient and trustworthy for scientific applications. I also explore questions in computational sociology and economics.
+My research is guided by the view that modern machine learning is inherently a systems problem. Its performance, efficiency, and reliability emerge from the complex interplay between learning algorithms and the computing systems that support them. Understanding and improving these interactions requires drawing on theoretical foundations and practical insights from both domains.
+
+I’m particularly interested in how **algorithm–system co-design** can make AI more efficient and trustworthy for solving important problems in science and engineering.

@@ -55,7 +55,7 @@ layout: default
 
     <section class="research home-section" id="research" aria-labelledby="research-title">
       <h2 id="research-title">Research</h2>
-      <p>{{ page.research.approach }}</p>
+      {{ page.research.approach | markdownify }}
       <ol class="projects">
         {% for project in page.research.projects %}
           <li>
