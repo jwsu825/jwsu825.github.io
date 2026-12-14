@@ -1,5 +1,15 @@
 <div class="wrap footer-inner">
-  <span>&copy; {{ site.time | date: '%Y' }} {{ site.name }}</span>
+  <div class="footer-meta">
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.name }}</span>
+    {% if page.url == '/' and page.analytics != false and jekyll.environment == 'production' %}
+      <a id="visitor-count" href="{{ '/terms/#visitor-counter' | relative_url }}"
+         title="Estimated homepage visitors, counted once per browser" hidden>
+        {% include icon.html name="service" %}
+        <span></span>
+      </a>
+      <script type="module" src="{{ '/assets/js/visitors.js' | relative_url }}"></script>
+    {% endif %}
+  </div>
   <nav aria-label="Footer">
     <a href="mailto:{{ site.author.email }}">Email</a>
     <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
