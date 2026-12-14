@@ -62,6 +62,7 @@ The detailed schedule may be adjusted according to the pace of the class and rec
 - [Course and Reinforcement Learning Overview (PDF)](/teaching/RL/RL-overview.pdf) — An overview of the course and reinforcement learning.
 - [Tabular Reinforcement Learning Summary (PDF)](/teaching/RL/tabularRL-summary.pdf) — A concise summary of the key concepts and methods in tabular reinforcement learning.
 - [Extended Tabular Reinforcement Learning Lecture Slides (Chinese, PDF)](/teaching/RL/tabular_rl_collection_zh.pdf) — Extended lecture slides covering tabular reinforcement learning in greater depth.
+- [Reinforcement Learning for Language Models (PDF)](/teaching/RL/RL-Lectures-2-4.pdf) — Four lectures on policy updates, preference learning, scaling RL training, and multi-agent systems, with worked examples and solutions.
 
 ## Suggested References
 
