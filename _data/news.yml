@@ -1,5 +1,7 @@
 # Newest first. Use paper, service, or award for the icon.
 - type: paper
+  text: "Four papers accepted to **ICLR 2027**, one as first author and two as corresponding author."
+- type: paper
   text: "Three papers accepted to the **AAAI 2027** Main Track, two as first author."
 - type: paper
   text: "One first-author paper accepted to **TMLR**."
