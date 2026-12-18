@@ -2,7 +2,10 @@
   {% for item in site.data.news offset:include.offset limit:include.limit %}
     <li>
       <span class="news-icon news-icon--{{ item.type }}">{% include icon.html name=item.type %}</span>
-      {{ item.text | markdownify }}
+      <div>
+        <time datetime="{{ item.date }}">{{ item.date | date: "%b %-d, %Y" }}</time>
+        {{ item.text | markdownify }}
+      </div>
     </li>
   {% endfor %}
 </ul>

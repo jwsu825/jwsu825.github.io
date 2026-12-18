@@ -1,31 +1,47 @@
 # Newest first. Use paper, service, or award for the icon.
-- type: paper
+# Use the date the announcement was first added to the site (YYYY-MM-DD).
+- date: "2026-12-17"
+  type: paper
   text: "Four papers accepted to **ICLR 2027**, one as first author and two as corresponding author."
-- type: paper
+- date: "2026-12-03"
+  type: paper
   text: "Three papers accepted to the **AAAI 2027** Main Track, two as first author."
-- type: paper
+- date: "2026-12-03"
+  type: paper
   text: "One first-author paper accepted to **TMLR**."
-- type: service
+- date: "2026-12-03"
+  type: service
   text: "I’ll serve as an Area Chair for **ICML 2027**."
-- type: service
+- date: "2026-08-31"
+  type: service
   text: "I’ll serve as an Area Chair for **ICLR 2027**."
-- type: paper
+- date: "2026-08-31"
+  type: paper
   text: "One paper accepted to **TMLR** as corresponding author."
-- type: paper
+- date: "2026-05-24"
+  type: paper
   text: "One first-author paper accepted to **TMLR**."
-- type: paper
+- date: "2026-05-24"
+  type: paper
   text: "One paper accepted to **KDD 2026** as corresponding author."
-- type: award
+- date: "2026-05-24"
+  type: award
   text: "I received the **ICML 2026** Gold Reviewer Award."
-- type: service
+- date: "2026-03-25"
+  type: service
   text: "Area Chair for **NeurIPS 2026**."
-- type: paper
+- date: "2026-01-31"
+  type: paper
   text: "One paper accepted to **EuroSys 2026** as corresponding author."
-- type: paper
+- date: "2026-01-30"
+  type: paper
   text: "Two papers accepted to **ICLR 2026**, one as corresponding author."
-- type: paper
+- date: "2026-01-21"
+  type: paper
   text: "One first-author paper accepted to **SIAM Journal on Mathematics of Data Science**."
-- type: paper
+- date: "2026-01-18"
+  type: paper
   text: "One first-author paper accepted to **Transactions on Economics and Computation**."
-- type: service
+- date: "2025-08-22"
+  type: service
   text: "Area Chair for **ICLR 2026**."
