@@ -57,6 +57,12 @@ The course is organized around the following topics:
 
 The detailed schedule may be adjusted according to the pace of the class and recent developments in the field.
 
+## Textbook
+
+*Modern Reinforcement Learning: An Algorithm and System Co-design Perspective* by Junwei Su (working draft).
+
+[Read online](/rl-book/) · [Download the complete PDF](/rl-book/book.pdf)
+
 ## Teaching Material
 
 - [Course and Reinforcement Learning Overview (PDF)](/teaching/RL/RL-overview.pdf) — An overview of the course and reinforcement learning.

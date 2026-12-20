@@ -6,6 +6,8 @@ main:
     url: /#research
   - title: Teaching
     url: /teaching/
+  - title: Textbook
+    url: /rl-book/
   - title: Talks
     url: /talks/
   - title: Guides
