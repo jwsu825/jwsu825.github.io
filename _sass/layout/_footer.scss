@@ -5,21 +5,11 @@
   font-size: 14px;
 }
 
-.footer-inner, .footer-inner nav, .footer-meta {
+.footer-inner, .footer-inner nav {
   display: flex;
   align-items: center;
   gap: 10px 24px;
   flex-wrap: wrap;
-}
-
-#visitor-count:not([hidden]) {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-
-  .icon { color: var(--accent); }
 }
 
 .footer-inner {

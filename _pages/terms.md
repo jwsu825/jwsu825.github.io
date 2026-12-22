@@ -1,7 +1,7 @@
 ---
 permalink: /terms/
 title: "Terms and Privacy Policy"
-modified: 2026-12-14
+modified: 2026-12-21
 ---
 
 {% include base_path %}
@@ -36,6 +36,6 @@ If you wish to disable cookies, you may do so through your web browser options. 
 
 ### Visitor counter
 
-The homepage displays an estimated visitor count. After a successful first visit, this site saves a flag in your browser’s local storage. Later visits read the total without increasing it. Using another browser or clearing site data can cause a repeat visit to count again.
+The homepage uses [Count API](https://countapi.mileshilliard.com/) to estimate how many browsers visit the site. The service keeps a public total, which the homepage does not display. After a successful count, this site saves a flag in your browser’s local storage to skip repeat visits. Switching browsers or clearing site data can cause a visit to count again.
 
-Your browser contacts [Count API](https://countapi.mileshilliard.com/) to update or read the public total. The service receives your IP address as part of the request. The counter sends no cookies, referring URL, or individual visitor ID. It skips the request when your browser signals Do Not Track or Global Privacy Control.
+Count API receives your IP address as part of the request. The counter sends no cookies, referring URL, or individual visitor ID. It skips the request when your browser signals Do Not Track or Global Privacy Control.
