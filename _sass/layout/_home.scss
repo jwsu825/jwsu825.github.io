@@ -127,7 +127,7 @@
       background: var(--accent);
     }
   }
-  h3 {
+  h3, .projects h4 {
     font-size: 18px;
     font-weight: 635;
     letter-spacing: -.02em;
@@ -230,6 +230,7 @@
 }
 
 .research > p { max-width: 80ch; }
+.research > h3 { font: 565 26px/1.25 $serif; }
 .research > ul {
   margin: 0 0 28px;
   padding: 0 0 26px 1.25em;

@@ -14,24 +14,26 @@ opportunities:
 
 research:
   approach: |
+    My research is driven by a fundamental scientific question: **How can we build machine learning systems that learn efficiently, reliably, and at scale?**
+
+    Addressing this question requires a unified understanding of **theory, algorithms, and systems**. Theory helps us understand the principles and fundamental limits of learning. Algorithms translate these principles into effective learning procedures. Computing systems determine how efficiently and reliably these procedures can be realized in practice. I am particularly interested in the interactions among these three domains and how understanding them can lead to new approaches to machine learning.
+
     My research is guided by a three-part mission.
 
-    - **Understand the structure.** Identify and formalize useful structures in machine learning problems, and develop theoretical foundations that explain how and why learning algorithms work.
-    - **Design better algorithms and systems.** Leverage these structures to develop more efficient, scalable, and trustworthy machine learning algorithms and systems through algorithm–system co-design.
-    - **Solve meaningful problems.** Apply principled machine learning methods to important scientific, engineering, operational, and societal problems where better models can support better decisions.
-
-    My current research focuses on the following directions.
+    - **Understand the structure.** Identify and formalize the underlying structures of learning problems, and develop theoretical foundations that explain how and why learning algorithms work, when they succeed, and where their limitations lie.
+    - **Design better algorithms and systems.** Exploit these structures to develop principled algorithms and computing systems that improve learning efficiency, scalability, and reliability through algorithm–system co-design.
+    - **Solve meaningful problems.** Translate fundamental advances in machine learning into solutions to important scientific, engineering, operational, and societal problems where better learning and decision-making can make a meaningful difference.
   projects:
-    - title: Reinforcement learning and large model post-training
-      description: I study the theoretical foundations and algorithmic design of reinforcement learning, with a particular interest in sample efficiency, exploration, reward modeling, and the post-training of large-scale models.
-    - title: Scalable and efficient machine learning systems
-      description: I investigate the interplay between learning algorithms and computing systems, seeking to develop principled approaches to algorithm–system co-design that improve the efficiency, scalability, and reliability of large-scale machine learning.
-    - title: Recursive self-improvement and agentic systems
-      description: I study the learning dynamics of AI agents and the mechanisms underlying recursive self-improvement (RSI). I am particularly interested in understanding when and how AI systems can improve their own capabilities, learning strategies, and problem-solving processes through experience and feedback.
-    - title: Trustworthy and efficient graph learning
-      description: I develop theoretical foundations and scalable algorithms for learning from graph-structured and temporal data, with an emphasis on efficiency, interpretability, robustness, and reliability in complex networked environments.
-    - title: AI for science and operations research
-      description: I explore how machine learning and reinforcement learning can advance scientific discovery, engineering design, and operational decision-making, particularly in problems involving complex dynamics, uncertainty, and resource constraints.
+    - title: Reinforcement Learning and Large Model Post-Training
+      description: I study the fundamental principles of learning from interaction and feedback. My research focuses on sample efficiency, exploration, reward modeling, and the theoretical and algorithmic foundations of reinforcement learning for the post-training of large-scale models.
+    - title: Scalable and Efficient Machine Learning Systems
+      description: I investigate how the mathematical and computational structures of learning algorithms interact with the underlying computing systems. My goal is to develop principled approaches to algorithm–system co-design that improve the efficiency, scalability, and reliability of large-scale machine learning.
+    - title: Recursive Self-Improvement and Agentic Systems
+      description: I study the learning dynamics and fundamental mechanisms of recursive self-improvement (RSI). I am particularly interested in understanding the conditions under which AI systems can autonomously improve their capabilities, learning strategies, and problem-solving processes through experience and feedback.
+    - title: Trustworthy and Efficient Graph Learning
+      description: I investigate how relational and temporal structures influence the learnability, efficiency, and trustworthiness of machine learning models. My work develops theoretical foundations and scalable algorithms for learning from complex, interconnected data.
+    - title: AI for Science and Operations Research
+      description: I explore how machine learning and reinforcement learning can advance scientific discovery, engineering design, and operational decision-making. I am particularly interested in problems involving complex dynamics, uncertainty, and resource constraints, where incorporating domain knowledge and exploiting problem structure are essential.
 
 education:
   - degree: PhD in Computer Science
